@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sara's Photography | Capturing Stories Through Light</title>
+    
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">Sara's Photography</a>
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact" class="btn-outline">Book a Session</a>
+        </div>
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section class="hero fullscreen-section" id="home">
+        <div class="hero-slideshow">
+          <!-- Slide 1 -->
+          <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=2070&auto=format&fit=crop');"></div>
+          <!-- Slide 2 -->
+          <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop');"></div>
+          <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+          <h1 class="cinematic-title">Sara's <br> Photography</h1>
+          <p class="tagline">"Capturing Stories Through Light."</p>
+          <div class="hero-cta">
+            <a href="#work" class="btn-primary">View Portfolio</a>
+            <a href="#contact" class="btn-secondary">Book a Session</a>
+          </div>
+        </div>
+        
+        <div class="scroll-indicator">
+          <span>Scroll</span>
+          <div class="line"></div>
+        </div>
+      </section>
+
+      <!-- 2. Featured Work -->
+      <section class="featured-work section-padding" id="work">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title reveal-text">Featured Work</h2>
+            <p class="section-subtitle reveal-fade">Selected stories captured through the lens.</p>
+          </div>
+          
+          <div class="asymmetrical-grid">
+            <div class="grid-item large reveal-slide-up">
+              <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1887&auto=format&fit=crop" alt="Wedding Photography" loading="lazy">
+                <div class="item-overlay">
+                  <h3>Ethereal Vows</h3>
+                  <span>Weddings</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="grid-item tall reveal-slide-up" style="transition-delay: 0.1s;">
+              <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1964&auto=format&fit=crop" alt="Portrait Experience" loading="lazy">
+                <div class="item-overlay">
+                  <h3>Soulful Gazes</h3>
+                  <span>Portraits</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="grid-item wide reveal-slide-up" style="transition-delay: 0.2s;">
+              <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4085ee6b633?q=80&w=2066&auto=format&fit=crop" alt="Travel Landscapes" loading="lazy">
+                <div class="item-overlay">
+                  <h3>Italian Riviera</h3>
+                  <span>Travel</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Portfolio Gallery Masonry -->
+      <section class="portfolio-gallery section-padding bg-darker" id="portfolio">
+        <div class="container">
+          <div class="gallery-header flex-between reveal-fade">
+            <h2 class="section-title">The Gallery</h2>
+            <div class="filters">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="weddings">Weddings</button>
+              <button class="filter-btn" data-filter="portraits">Portraits</button>
+              <button class="filter-btn" data-filter="travel">Travel</button>
+            </div>
+          </div>
+
+          <div class="masonry-grid" id="gallery-grid">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+        
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+          <span class="close-lightbox">&times;</span>
+          <img class="lightbox-img" src="" alt="Fullscreen image">
+          <div class="lightbox-caption"></div>
+        </div>
+      </section>
+
+      <!-- 4. About Sara -->
+      <section class="about-section section-padding" id="about">
+        <div class="container container-split">
+          <div class="split-left image-reveal">
+            <div class="portrait-wrapper">
+               <img src="https://images.unsplash.com/photo-1605462863863-10d9e47e15ee?q=80&w=2070&auto=format&fit=crop" alt="Sara - Professional Photographer" loading="lazy">
+               <div class="gold-accent-box"></div>
+            </div>
+          </div>
+          <div class="split-right content-reveal">
+            <h2 class="section-title">The Artist</h2>
+            <h3 class="subsection-title">Capturing moments that outlive time.</h3>
+            <p class="body-text">
+              Based in Kerala, Sara is a professional photographer who specializes in capturing emotional and cinematic visual stories. 
+              With over a decade of experience blending fine art minimalism and editorial fashion styling, her approach focuses on raw authenticity.
+            </p>
+            <p class="body-text">
+               "My camera is merely a tool to document the poetry of human connection, the fleeting romance of light, and the quiet grandeur of the world."
+            </p>
+            <a href="#contact" class="btn-text">Connect with Sara <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Services -->
+      <section class="services-section section-padding bg-darker" id="services">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title reveal-text">Expertise</h2>
+          </div>
+          
+          <div class="service-cards-grid">
+            <div class="service-card reveal-slide-up">
+              <div class="card-icon">💍</div>
+              <h3>Weddings</h3>
+              <p>Cinematic documentation of your most profound celebration.</p>
+            </div>
+            <div class="service-card reveal-slide-up" style="transition-delay: 0.1s;">
+              <div class="card-icon">👤</div>
+              <h3>Portraits</h3>
+              <p>Editorial-style personal and professional portraiture.</p>
+            </div>
+            <div class="service-card reveal-slide-up" style="transition-delay: 0.2s;">
+              <div class="card-icon">🥂</div>
+              <h3>Events</h3>
+              <p>Discrete narrative coverage for exclusive gatherings.</p>
+            </div>
+            <div class="service-card reveal-slide-up" style="transition-delay: 0.3s;">
+              <div class="card-icon">🏢</div>
+              <h3>Commercial</h3>
+              <p>High-end brand narratives and product visual stories.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Process Timeline -->
+      <section class="process-section section-padding" id="process">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title reveal-text">The Journey</h2>
+            <p class="section-subtitle">A seamless editorial workflow.</p>
+          </div>
+          
+          <div class="timeline">
+            <div class="timeline-item reveal-fade">
+              <div class="step-num">01</div>
+              <div class="step-content">
+                <h4>Consultation</h4>
+                <p>Understanding your vision, aesthetic, and specific story requirements.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-fade">
+              <div class="step-num">02</div>
+              <div class="step-content">
+                <h4>Planning</h4>
+                <p>Location scouting, mood board creation, and schedule coordination.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-fade">
+              <div class="step-num">03</div>
+              <div class="step-content">
+                <h4>Photoshoot</h4>
+                <p>Relaxed, undirected moments captured with cinematic precision.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-fade">
+              <div class="step-num">04</div>
+              <div class="step-content">
+                <h4>Editing</h4>
+                <p>Meticulous color grading and fine-art retouching in the studio.</p>
+              </div>
+            </div>
+             <div class="timeline-item reveal-fade">
+              <div class="step-num">05</div>
+              <div class="step-content">
+                <h4>Delivery</h4>
+                <p>Secure digital gallery and premium print options delivered to you.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Experience / Testimonials -->
+      <section class="testimonials-section section-padding bg-darker">
+        <div class="container">
+          <div class="testimonial-carousel reveal-scale">
+            <div class="testimonial-track">
+              <!-- Slide -->
+              <div class="testimonial-slide active">
+                <div class="stars">★★★★★</div>
+                <p class="quote">"Sara didn't just take pictures; she captured the exact feeling of our wedding day. Looking at the album feels like watching a high-end cinema piece."</p>
+                <div class="client-info">
+                  <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Eleanor R." class="client-avatar">
+                  <div class="client-details">
+                    <span class="client-name">Eleanor M.</span>
+                    <span class="client-role">Wedding Client</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+             <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Pricing Packages -->
+      <section class="pricing-section section-padding" id="pricing">
+         <div class="container">
+            <div class="section-header text-center">
+              <h2 class="section-title reveal-text">Investment</h2>
+            </div>
+            
+            <div class="pricing-grid">
+              <div class="pricing-card reveal-slide-up">
+                <h3>Basic</h3>
+                <div class="price">From $800</div>
+                <ul class="features">
+                  <li>2 Hours Coverage</li>
+                  <li>30 Edited Images</li>
+                  <li>Online Gallery</li>
+                  <li>Print Release</li>
+                </ul>
+                <a href="#contact" class="btn-outline w-100">Inquire Now</a>
+              </div>
+              
+              <div class="pricing-card recommended reveal-slide-up" style="transition-delay: 0.1s;">
+                <div class="badge">Signature</div>
+                <h3>Standard</h3>
+                <div class="price">From $1500</div>
+                <ul class="features">
+                  <li>4 Hours Coverage</li>
+                  <li>75 Edited Images</li>
+                  <li>Online Gallery</li>
+                  <li>Print Release</li>
+                  <li>1 Framed 11x14 Print</li>
+                </ul>
+                <a href="#contact" class="btn-primary w-100">Inquire Now</a>
+              </div>
+              
+              <div class="pricing-card reveal-slide-up" style="transition-delay: 0.2s;">
+                <h3>Premium</h3>
+                <div class="price">From $2800</div>
+                <ul class="features">
+                  <li>8 Hours Coverage</li>
+                  <li>Full Edited Gallery</li>
+                  <li>Online Gallery</li>
+                  <li>Print Release</li>
+                  <li>Premium Layflat Album</li>
+                </ul>
+                <a href="#contact" class="btn-outline w-100">Inquire Now</a>
+              </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- 9. Instagram Gallery -->
+      <section class="social-section section-padding no-bottom">
+        <div class="instagram-grid">
+          <a href="#" class="ig-item"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=2698&auto=format&fit=crop" loading="lazy"></a>
+          <a href="#" class="ig-item"><img src="https://images.unsplash.com/photo-1469504512102-900f29606341?q=80&w=2086&auto=format&fit=crop" loading="lazy"></a>
+          <a href="#" class="ig-item"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=2070&auto=format&fit=crop" loading="lazy"></a>
+          <a href="#" class="ig-item"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2070&auto=format&fit=crop" loading="lazy"></a>
+          <a href="#" class="ig-item ig-overlay-link">
+             <div class="overlay-content">
+               <span>@saras_photography</span>
+               <p>Follow on Instagram</p>
+             </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 10. Contact Section -->
+      <section class="contact-section section-padding bg-darker" id="contact">
+        <div class="container container-split">
+          <div class="split-left contact-info reveal-fade">
+             <h2 class="section-title">Let's create something timeless.</h2>
+             <p class="body-text mb-medium">Currently booking selected dates for the upcoming season in Kerala and worldwide.</p>
+             
+             <div class="contact-details">
+               <div class="detail-item">
+                 <h5>Email</h5>
+                 <p><a href="mailto:saraannmohan@gmail.com">saraannmohan@gmail.com</a></p>
+               </div>
+               <div class="detail-item">
+                 <h5>Phone</h5>
+                 <p><a href="tel:+916238551286">+91 6238551286</a></p>
+               </div>
+               <div class="detail-item">
+                 <h5>Studio</h5>
+                 <p>Palakkad, Kerala<br>By Appointment Only</p>
+               </div>
+             </div>
+          </div>
+          
+          <div class="split-right form-wrapper reveal-slide-up">
+            <form class="booking-form" id="bookingForm">
+              <div class="form-group">
+                <input type="text" id="name" required placeholder="Your Name">
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" required placeholder="Email Address">
+              </div>
+              <div class="form-group">
+                <select id="service" required>
+                  <option value="" disabled selected>Interested In...</option>
+                  <option value="wedding">Wedding Photography</option>
+                  <option value="portrait">Portrait Session</option>
+                  <option value="event">Event Coverage</option>
+                  <option value="commercial">Commercial/Brand</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea id="message" rows="4" required placeholder="Tell me about your vision"></textarea>
+              </div>
+              <button type="submit" class="btn-primary w-100">Send Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+           <div class="footer-brand">
+             <h3>Sara's Photography</h3>
+             <p>Capturing Stories Through Light.</p>
+           </div>
+           
+           <div class="footer-links">
+             <h4>Explore</h4>
+             <a href="#work">Portfolio</a>
+             <a href="#about">About Sara</a>
+             <a href="#pricing">Investment</a>
+           </div>
+           
+           <div class="footer-social">
+             <h4>Connect</h4>
+             <a href="#">Instagram</a>
+             <a href="#">Behance</a>
+             <a href="#">Pinterest</a>
+           </div>
+           
+           <div class="footer-newsletter">
+             <h4>Newsletter</h4>
+             <form class="newsletter-form">
+               <input type="email" placeholder="Email Address">
+               <button type="submit">→</button>
+             </form>
+           </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2026 Sara's Photography. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
